@@ -1,6 +1,6 @@
-# Projeto API SDM_25_2 (versão simplificada) 🚀
+# Projeto API SDM_25_2 
 
-Olá! Sou estagiário júnior e fiz essa API para a disciplina na faculdade.
+Fiz essa API para a disciplina na faculdade.
 Ela é simples e tem as tabelas do trabalho: cidades, categorias, clientes, produtos, pedidos e pedidos_produtos.
 
 ## Como usar (passo a passo)
