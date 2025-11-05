@@ -17,4 +17,4 @@ Ela é simples e tem as tabelas do trabalho: cidades, categorias, clientes, prod
 ## Observações
 - Conexão MySQL já configurada para user `admin` e senha `1234`.
 - Mantive o código bem simples pra apresentar na faculdade.
-- Se quiser, eu deixo esse projeto no meu GitHub também.
+
