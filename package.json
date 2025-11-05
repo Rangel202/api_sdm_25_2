@@ -1,0 +1,9 @@
+{
+  "name": "api_sdm_25_2",
+  "version": "1.3.0",
+  "description": "Versão simplificada da API para trabalho da faculdade (estagiário júnior).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "mysql2": "^3.3.5" }
+}
